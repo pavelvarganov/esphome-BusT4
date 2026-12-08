@@ -6,6 +6,7 @@
 #include <string>
 #include <algorithm>
 #include <cctype>
+#include <cinttypes>
 
 namespace esphome::bus_t4 {
 
@@ -811,7 +812,7 @@ void BusT4Cover::parse_oxi_packet(const T4Packet &packet) {
     uint8_t remote_mode = payload[7] + 1;
     uint8_t press_count = payload[6];
 
-    ESP_LOGI(TAG, "Remote: serial=%08X, cmd=%d, btn=%d, mode=%d, presses=%d",
+    ESP_LOGI(TAG, "Remote: serial=%08" PRIX32 ", cmd=%d, btn=%d, mode=%d, presses=%d",
              remote_serial, remote_command, remote_button, remote_mode, press_count);
   }
 
