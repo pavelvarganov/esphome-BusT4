@@ -822,7 +822,7 @@ void BusT4Cover::parse_oxi_packet(const T4Packet &packet) {
     uint8_t button = payload[0] >> 4;  // High nibble
     uint32_t remote_serial = (payload[0] & 0x0F) | (payload[1] << 4) | (payload[2] << 12) | (payload[3] << 20);
 
-    ESP_LOGI(TAG, "Button press: btn=%d, remote=%05X", button, remote_serial);
+    ESP_LOGI(TAG, "Button press: btn=%d, remote=%05" PRIX32, button, remote_serial);
   }
 }
 
