@@ -4,6 +4,7 @@
 #include "esphome/core/log.h"
 #include "esphome/core/helpers.h"
 
+#include "hex_dump.h"
 #include "t4_packet.h"
 
 #include <esp_rom_sys.h>
